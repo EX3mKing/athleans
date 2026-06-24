@@ -1,0 +1,112 @@
+[
+    {
+        "id": 1,
+        "title": "Full Body Blast",
+        "type": "Strength",
+        "level": "Advanced",
+        "location": "Gym",
+        "durationMinutes": 45,
+        "equipment": [
+            "Dumbbell",
+            "Bench"
+        ],
+        "bodyParts": [
+            "Full Body"
+        ],
+        "coverImage": "assets/workouts/full-body-blast.jpg",
+        "description": "A demanding full-body strength circuit hitting every major muscle group with compound lifts.",
+        "exercises": [
+            {
+                "name": "Barbell Squat",
+                "sets": 4,
+                "reps": 10
+            },
+            {
+                "name": "Bench Press",
+                "sets": 4,
+                "reps": 8
+            },
+            {
+                "name": "Bent-Over Row",
+                "sets": 4,
+                "reps": 10
+            },
+            {
+                "name": "Overhead Press",
+                "sets": 3,
+                "reps": 12
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "HIIT Express",
+        "type": "Cardio",
+        "level": "Intermediate",
+        "location": "Home",
+        "durationMinutes": 20,
+        "equipment": [
+            "No Equipment"
+        ],
+        "bodyParts": [
+            "Full Body"
+        ],
+        "coverImage": "assets/workouts/hiit-express.jpg",
+        "description": "Short, intense intervals to spike your heart rate and burn calories fast — no gear needed.",
+        "exercises": [
+            {
+                "name": "Burpees",
+                "sets": 4,
+                "reps": 15
+            },
+            {
+                "name": "Mountain Climbers",
+                "sets": 4,
+                "reps": 20
+            },
+            {
+                "name": "Jump Squats",
+                "sets": 4,
+                "reps": 15
+            },
+            {
+                "name": "High Knees",
+                "sets": 4,
+                "reps": 30
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Core Crusher",
+        "type": "Strength",
+        "level": "Beginner",
+        "location": "Home",
+        "durationMinutes": 15,
+        "equipment": [
+            "No Equipment"
+        ],
+        "bodyParts": [
+            "Abs"
+        ],
+        "coverImage": "assets/workouts/core-crusher.jpg",
+        "description": "A beginner-friendly core routine focusedon stability and control.",
+        "exercises": [
+            {
+                "name": "Plank (hold, seconds)",
+                "sets": 3,
+                "reps": 45
+            },
+            {
+                "name": "Crunches",
+                "sets": 3,
+                "reps": 20
+            },
+            {
+                "name": "Russian Twists",
+                "sets": 3,
+                "reps": 20
+            }
+        ]
+    }
+]
